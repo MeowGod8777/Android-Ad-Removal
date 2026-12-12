@@ -41,9 +41,11 @@ LINE 以外的 Android App 去廣告、靜態 patch、AdGuard / DNS / Local VPN 
 
 ### Public repo 注意
 
-這個 repo 是 Public。
+這個 repo 是 Public，以下資料不要放上來：
 
-不要放：原始 APK、重簽 APK、私人 signing key、帳號資料、未去識別 log。
+- 原始 APK、重簽 APK。
+- 私人 signing key。
+- 帳號資料、未去識別 log。
 
 ---
 
